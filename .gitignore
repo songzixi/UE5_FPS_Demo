@@ -1,0 +1,12 @@
+Saved/Autosaves/Game/Fab/BMD-4-based_Rakushka_with_textures_/колёса_Auto5.uasset
+Saved/Autosaves/
+
+# 屏蔽编译Build目录
+Build/
+# 屏蔽所有日志文件
+*.log
+# UE必备忽略目录
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
